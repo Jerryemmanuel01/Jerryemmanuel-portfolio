@@ -3,7 +3,7 @@ import { backendSkills, frontendSkills, otherSkills } from "../libs/utils";
 const Skills = () => {
   return (
     <div
-      className="relative min-h-screen py-10"
+      className="relative min-h-screen py-10 pb-28"
       style={{
         backgroundImage:
           "radial-gradient(260% 120% at 50% 0%, #101a3e, #10192a )",
