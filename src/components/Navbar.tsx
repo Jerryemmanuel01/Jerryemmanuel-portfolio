@@ -35,7 +35,7 @@ const Navbar = () => {
       >
         {/* Mobile backdrop overlay */}
 
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-30">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-30">
           <div className="flex justify-between items-center h-16">
             {/* Logo */}
             <motion.div

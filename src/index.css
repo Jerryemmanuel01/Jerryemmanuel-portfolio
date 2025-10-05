@@ -6,3 +6,47 @@ body{
     font-family: "inter", sans-serif;
     color: white;
 }
+
+.custom-shape-divider-bottom-1759576559 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+    transform: rotate(180deg);
+}
+
+.custom-shape-divider-bottom-1759576559 svg {
+    position: relative;
+    display: block;
+    width: calc(111% + 1.3px);
+    height: 90px;
+}
+
+.custom-shape-divider-bottom-1759576559 .shape-fill {
+    fill: #101A3E;
+}
+
+/* second divider */
+
+.custom-shape-divider-bottom-1759657007 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+    transform: rotate(180deg);
+}
+
+.custom-shape-divider-bottom-1759657007 svg {
+    position: relative;
+    display: block;
+    width: calc(191% + 1.3px);
+    height: 100px;
+}
+
+.custom-shape-divider-bottom-1759657007 .shape-fill {
+    fill: #101A3D;
+}
